@@ -8,6 +8,7 @@ Welcome to the helloworld wiki!
 ![SVG NOT Include Metadata](SVG_Rectangle_NOTIncludeSVGMetadata.svg)
 
 * PNG
+![PNG](PNG_Rectangle.png)
 
 
 
