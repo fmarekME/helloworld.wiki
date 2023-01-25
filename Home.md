@@ -1,11 +1,5 @@
 Welcome to the helloworld wiki!
 
-![SVG Include Metadata](SVG_Rectangle_IncludeSVGMetadata.svg)
-
-![SVG NOT Include Metadata](SVG_Rectangle_NOTIncludeSVGMetadata.svg)
-
-![PNG](PNG_Rectangle.png)
-
-
+![](https://github.com/fmarekME/helloworld/blob/master/PNG_Rectangle.png)
 
 
